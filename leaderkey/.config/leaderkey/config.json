@@ -85,6 +85,11 @@
     {
       "actions" : [
         {
+          "key" : "a",
+          "type" : "application",
+          "value" : "/Applications/MacPorts/Alacritty.app"
+        },
+        {
           "key" : "c",
           "type" : "application",
           "value" : "/Applications/VSCodium.app"
@@ -93,6 +98,11 @@
           "key" : "o",
           "type" : "application",
           "value" : "/Applications/Obsidian.app"
+        },
+        {
+          "key" : "t",
+          "type" : "application",
+          "value" : "/Applications/Todoist.app"
         }
       ],
       "iconPath" : "chevron.left.forwardslash.chevron.right",
