@@ -1,0 +1,8 @@
+[font]
+size = 14 # default
+
+[window]
+# decorations_theme_variant = "Dark"
+decorations = "Buttonless"
+opacity = 0.90
+blur = true
