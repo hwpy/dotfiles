@@ -3,7 +3,7 @@ bindkey "^[[B" history-search-forward
 
 # source /opt/local/share/nvm/init-nvm.sh # optional for nvm
 #
-# zsh boost
+# zsh
 source /opt/local/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 source /opt/local/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 
@@ -28,8 +28,8 @@ alias ht="htop"
 alias bt="btop"
 alias cm="cmatrix -u 20"
 alias gdu="gdu-go"
-alias op="opencode"
-alias ops="opencode service stop"
+alias opc="opencode"
+alias opcs="opencode service stop"
 t() {
   local sessions session
 

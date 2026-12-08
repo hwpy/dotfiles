@@ -24,9 +24,8 @@ alias q="exit"
 alias n="nvim"
 alias ht="htop"
 alias bt="btop"
-alias ra="ranger"
-alias op="opencode"
-alias ops="opencode service stop"
+alias opc="opencode"
+alias opcs="opencode service stop"
 t() {
   local sessions session
 
