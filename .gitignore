@@ -20,6 +20,8 @@ env/.config/env/env
 !/gnome/
 !/gtk*/
 **/gtk*/bookmarks
+!/ghostty/
+ghostty/.config/ghostty/local
 !/hypr/
 !/kitty/
 !/leaderkey/

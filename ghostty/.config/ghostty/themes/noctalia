@@ -1,0 +1,26 @@
+# Порт темы noctalia из alacritty/themes/noctalia.toml
+background = #0f1417
+foreground = #dfe3e7
+
+cursor-color = #dfe3e7
+cursor-text = #0f1417
+
+selection-background = #40484c
+selection-foreground = #c0c7cd
+
+palette = 0=#40484c
+palette = 1=#ffb4ab
+palette = 2=#8dcff1
+palette = 3=#b4cad6
+palette = 4=#c8c2ea
+palette = 5=#8dcff1
+palette = 6=#b4cad6
+palette = 7=#dfe3e7
+palette = 8=#8a9297
+palette = 9=#ffb4ab
+palette = 10=#8dcff1
+palette = 11=#b4cad6
+palette = 12=#c8c2ea
+palette = 13=#8dcff1
+palette = 14=#b4cad6
+palette = 15=#dfe3e7

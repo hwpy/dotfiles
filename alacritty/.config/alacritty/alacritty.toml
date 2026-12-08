@@ -11,7 +11,7 @@ dimensions = { columns = 170, lines = 45 }
 # startup_mode = "Maximized"
 # dynamic_title = false
 option_as_alt = "Both"
-padding = { x = 5, y = 5 }
+padding = { x = 10, y = 10 }
 
 [selection]
 save_to_clipboard = true

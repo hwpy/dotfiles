@@ -1,0 +1,5 @@
+# Liquid Glass (macOS 26+, Ghostty >= 1.2); на старых версиях macOS: background-blur = 20
+background-opacity = 0.95
+background-blur = macos-glass-regular
+# background-blur = macos-glass-clear
+# background-opacity-cells = true

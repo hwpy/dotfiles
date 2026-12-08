@@ -1,0 +1,32 @@
+# Тема и оформление окна
+theme = noctalia
+window-theme = dark
+
+# Шрифт
+font-family = JetBrainsMono Nerd Font
+font-style = Light
+font-size = 14
+
+# Окно
+macos-titlebar-style = transparent
+window-padding-x = 10
+window-padding-y = 10
+window-padding-balance = true
+window-save-state = always
+
+# Курсор
+cursor-style = underline
+cursor-style-blink = true
+mouse-hide-while-typing = true
+
+# Поведение
+copy-on-select = clipboard
+confirm-close-surface = false
+macos-option-as-alt = true
+
+# Alt+←/→ как в alacritty (ESC b / ESC f)
+keybind = alt+left=text:\x1bb
+keybind = alt+right=text:\x1bf
+
+# Машинные переопределения (в git не попадает)
+config-file = ?local
