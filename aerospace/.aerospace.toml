@@ -131,7 +131,7 @@ on-mode-changed = []
     cmd-m = [] # Disable "minimize"
 
     # Open apps
-    alt-enter = 'exec-and-forget open -b org.alacritty'
+    alt-shift-enter = 'exec-and-forget open -b org.alacritty'
     alt-b = 'exec-and-forget open -b org.mozilla.firefox'
     alt-e = 'exec-and-forget open ~/Downloads'
 
